@@ -5,3 +5,15 @@
 .claude-flow/data/
 .claude-flow/logs/
 .claude-flow/sessions/
+# Ruflo runtime state (rewritten on most runs; config files above stay tracked)
+.swarm/
+.claude-flow/cost/
+.claude-flow/metrics/
+.claude-flow/policy/
+.claude-flow/security/
+.claude-flow/swarm/
+.claude-flow/mods/session.json
+.claude-flow/protector-mod/alerts.jsonl
+.claude-flow/protector-mod/baseline.json
+.claude-flow/protector-mod/ring.json
+.claude-flow/protector-mod/status.json
