@@ -5,13 +5,13 @@
   "modVersion": "0.1.1",
   "mode": "learn",
   "guard": true,
-  "calls": 5,
+  "calls": 23,
   "blocked": 0,
-  "startedAt": 1797654160783,
-  "startedMs": 1797654160783,
-  "updatedAt": 1797654259773,
-  "updatedMs": 1797654259773,
-  "summary": "Project Anatole · learn · 0 open alerts · 0 blocked · baseline learning 24%",
+  "startedAt": 1797658285692,
+  "startedMs": 1797658285692,
+  "updatedAt": 1797659833151,
+  "updatedMs": 1797659833151,
+  "summary": "Project Anatole · learn · 0 open alerts · 0 blocked · baseline learning 38%",
   "alerts": {
     "open": 0,
     "critical": 0,
@@ -22,9 +22,9 @@
   },
   "baseline": {
     "state": "learning",
-    "maturity": 24,
-    "events": 5,
-    "sessions": 2,
+    "maturity": 38,
+    "events": 11,
+    "sessions": 4,
     "firstSeenAt": 1797653063768
   },
   "rules": {
