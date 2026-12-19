@@ -12,6 +12,7 @@
 .claude-flow/policy/
 .claude-flow/security/
 .claude-flow/swarm/
+.claude-flow/agents/
 .claude-flow/mods/session.json
 .claude-flow/protector-mod/alerts.jsonl
 .claude-flow/protector-mod/baseline.json
